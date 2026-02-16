@@ -13,7 +13,7 @@ export function Sumar(){
     const Result=Frac1+Frac2
 } return Result
 
-export function restar(){
+export function Restar(){
         //Fracción 1
     const nume1=a
     const deno1=b
@@ -27,7 +27,7 @@ export function restar(){
     const Result=Frac1-Frac2
 } return Result
 
-export function multiplicar(){
+export function Multiplicar(){
         //Fracción 1
     const nume1=a
     const deno1=b
@@ -41,7 +41,7 @@ export function multiplicar(){
     const Result=Frac1*Frac2
 } return Result
 
-export function dividir(){
+export function Dividir(){
         //Fracción 1
     const nume1=a
     const deno1=b
