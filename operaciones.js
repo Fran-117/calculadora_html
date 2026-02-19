@@ -1,5 +1,5 @@
 //CREAMOS LAS FUNCIONES 
-export function Sumar(){
+export function Sumar(a, b, c, d){
     //Fracción 1
     const num1=a
     const den1=b
@@ -11,9 +11,10 @@ export function Sumar(){
     const Frac2=num2/den2
 
     const Result=Frac1+Frac2
-} return Result
+    return Result
+} 
 
-export function Restar(){
+export function Restar(a, b, c, d){
         //Fracción 1
     const num1=a
     const den1=b
@@ -25,9 +26,10 @@ export function Restar(){
     const Frac2=num2/den2
 
     const Result=Frac1-Frac2
-} return Result
+    return Result
+}
 
-export function Multiplicar(){
+export function Multiplicar(a, b, c, d){
         //Fracción 1
     const num1=a
     const den1=b
@@ -39,9 +41,10 @@ export function Multiplicar(){
     const Frac2=num2/den2
 
     const Result=Frac1*Frac2
-} return Result
+    return Result
+}
 
-export function Dividir(){
+export function Dividir(a, b, c, d){
         //Fracción 1
     const num1=a
     const den1=b
@@ -53,4 +56,5 @@ export function Dividir(){
     const Frac2=num2/den2
 
     const Result=Frac1/Frac2
-} return Result
+    return Result
+}

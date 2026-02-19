@@ -58,13 +58,43 @@
         <script type="module">
             import { Sumar, Restar, Multiplicar, Dividir } from './operaciones.js';
 
-            let num1=Number(document.getElementById("numerador1").value);
-            let den1=Number(document.getElementById("denominador1").value);
-            let num2=Number(document.getElementById("numerador2").value);
-            let den2=Number(document.getElementById("denominador2").value);
-
             window.sumar = function() {
+                let num1=Number(document.getElementById("numerador1").value);
+                let den1=Number(document.getElementById("denominador1").value);
+                let num2=Number(document.getElementById("numerador2").value);
+                let den2=Number(document.getElementById("denominador2").value);
+
                 const resultado = Sumar(num1, den1, num2, den2);
+                document.getElementById("resultado").textContent = resultado;
+            }
+
+            window.restar = function() {
+                let num1=Number(document.getElementById("numerador1").value);
+                let den1=Number(document.getElementById("denominador1").value);
+                let num2=Number(document.getElementById("numerador2").value);
+                let den2=Number(document.getElementById("denominador2").value);
+
+                const resultado = Restar(num1, den1, num2, den2);
+                document.getElementById("resultado").textContent = resultado;
+            }
+
+            window.multiplicar = function() {
+                let num1=Number(document.getElementById("numerador1").value);
+                let den1=Number(document.getElementById("denominador1").value);
+                let num2=Number(document.getElementById("numerador2").value);
+                let den2=Number(document.getElementById("denominador2").value);
+
+                const resultado = Multiplicar(num1, den1, num2, den2);
+                document.getElementById("resultado").textContent = resultado;
+            }
+
+            window.dividir = function() {
+                let num1=Number(document.getElementById("numerador1").value);
+                let den1=Number(document.getElementById("denominador1").value);
+                let num2=Number(document.getElementById("numerador2").value);
+                let den2=Number(document.getElementById("denominador2").value);
+
+                const resultado = Dividir(num1, den1, num2, den2);
                 document.getElementById("resultado").textContent = resultado;
             }
         </script>
