@@ -9,8 +9,22 @@ h1{
 
 }
 
-tabla{
+.contenedor{
     margin: auto;
     margin-top: 50px;
     border-collapse: collapse;
+    max-width: 600px;
+    text-align: center;
+}
+
+.botones{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.res{
+    margin-top: 20px;
+    text-align: center;
 }
